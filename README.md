@@ -46,12 +46,11 @@
 - Clear, reproducible bug reports that save engineering time
 - Release confidence - regression coverage, smoke suites and CI integration
 
-## 📊 GitHub Stats
+## 🌱 Currently
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ezyjubayerahmed&show_icons=true&theme=dark&hide_border=false" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezyjubayerahmed&layout=compact&theme=dark" alt="Top Languages" />
-</p>
+- Growing Playwright coverage across EzyCourse release flows
+- Deepening API and performance testing practice
+- Sharing reusable test utilities and QA notes here
 
 ## 📬 Connect with Me
 
